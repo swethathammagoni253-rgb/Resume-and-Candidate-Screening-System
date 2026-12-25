@@ -1,7 +1,7 @@
 
 # Resume and Candidate Screening System
 
-## Machine Learning and Natural Language Processing | Future Interns – Task 3 (2026)
+## Machine Learning and Natural Language Processing 
 
 **Developed by:** Thammagoni Swetha Goud  
 **Course:** Bachelor of Computer Applications (BCA)  
