@@ -7,7 +7,6 @@
 **Course:** Bachelor of Computer Applications (BCA)  
 **University:** KL University  
 **Project Domain:** Machine Learning, Natural Language Processing, and Data Analytics  
-**Target Job Role:** Data Analyst
 
 ---
 
