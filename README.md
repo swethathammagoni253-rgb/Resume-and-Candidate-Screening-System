@@ -399,8 +399,7 @@ The system is intended to support human recruiters rather than replace human dec
 
 **Thammagoni Swetha Goud**  
 BCA Student | KL University  
-Machine Learning Project – Future Interns Task 3 (2026)
-
+Machine Learning Project – 
 ---
 
 ## 19. References
